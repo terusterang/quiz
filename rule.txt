@@ -1,0 +1,3 @@
+- Quiz berupa pertanyaan atau perintah yang diajukan kepada peserta.
+- Peserta dan pertanyaan akan dipilih secara acak.
+- Pertanyaan atau perintah harus dijawab atau dilakukan oleh peserta saat gilirannya. Jawaban orang lain tidak valid.
